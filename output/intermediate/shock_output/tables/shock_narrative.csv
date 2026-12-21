@@ -1,0 +1,37 @@
+Country,Year,Shock,Flag,Technologies (highest productivity rating),Mean rating
+AUS,2012,+1.94,---,NGS; Electrical wiring interconnection system; Z/TPF,84.7
+AUS,1978,-2.16,---,Metal-Oxide-Semiconductor Field-Effect Transistor; Compiler bootstrapping; Memory chip,91.7
+BEL,1997,+2.03,---,Microsoft Office/related executables and components; Internet Protocol network; Internet server,90.0
+BEL,1995,-2.01,---,Internet Protocol Suite; Automatic sequencing; Excel (application),91.7
+CAN,1942,+2.35,war,Ammonia synthesis; Nitrogen Fixation; Emergency Shipbuilding Program,92.7
+CAN,2001,-2.77,---,Geographic positioning system; Google Search; Digital Imaging and Communications in Medicine,86.0
+CHE,1999,+2.69,---,Internet Technology; Application/msword; Non-Linear editing system,90.7
+CHE,1962,-2.32,---,Circuit board manufacturing; CZ process; Silicon crystalization,90.0
+DEU,1936,+2.22,---,National Grid; AND Gate; Knuckle coupler,91.7
+DEU,1970,-1.77,---,The Box (ISO container); Automated hematology; Disk subsystem,93.0
+DNK,1989,+2.86,---,Electronic and Electrical Computer-aided design; Electronic computer-aided design; Welding robot,90.0
+DNK,1965,-3.03,---,Ammonia synthesis; National Grid; Silicon crystal,95.0
+ESP,2003,+3.29,---,Internet Access; Internet Technology; Array hybridization,90.7
+ESP,1989,-4.45,---,EDA tool; Knuckle coupler; Spreadsheet software,90.0
+FIN,1918,+3.36,war,AC induction motor; Earth Mover; Chrome tanning,93.3
+FIN,1942,-2.08,war,Crawler tractor; Time-And-Motion Study; Smith Corona,88.3
+FRA,1997,+2.45,---,Office Suite; Microsoft Office/related executables and components; Internet Protocol network,91.7
+FRA,1942,-2.68,war,Bovie; Condensation polymerization; Punched card interpreter,81.7
+GBR,1916,+3.09,war,High-voltage transmission line; Accounting Machine; AC Motor,90.7
+GBR,2001,-3.50,---,Application-level package managers; Google Search; PHP (programming language),85.0
+IRL,1993,+2.68,---,P.C.R.; DIX Ethernet; Internet Backbone,91.7
+IRL,1996,-3.47,---,BLAST; Mail Transfer Protocol; Radio Navigation Satellite Service,90.0
+ITA,2001,+4.50,---,The Internet; Internet in North America; Blastx,94.0
+ITA,1996,-2.24,---,Automatic sequencing; Excel (application); Fast spin echo,90.0
+JPN,1925,+5.59,---,Electric power grid; Electricity delivery; Ginaca machine,94.0
+JPN,1999,-3.84,---,Blastx; Application/msword; Internet 1.0,90.7
+NLD,1999,+3.25,---,Internet Access; Blastx; Internet Technology,93.0
+NLD,1992,-2.47,---,Internet Protocol Suite; Thermocycler; Quark Express,92.3
+NOR,2008,+2.72,---,Slickwater; Ultra-high-throughput screening; Online conferencing,83.3
+NOR,1958,-2.13,---,Injection Molding; Landini (tractor); Row Crop tractor,90.0
+PRT,2003,+3.32,---,The Internet; Internet in North America; Blastx,94.0
+PRT,1999,-3.78,---,Office Suite; Automated DNA sequencing; Automatic sequencing,91.7
+SWE,1989,+3.02,---,Computer-Aided Design; CATIA; Ethernet network,90.0
+SWE,1965,-1.87,---,Basic Oxygen Furnace; Central Processing Unit; Computer operating system,92.3
+USA,1942,+6.03,war,Texas electricity grid; Emergency Shipbuilding Program; Liberty Ship,88.7
+USA,2000,-5.40,---,Capillary array; Geographic positioning system; Digital satellite news-gathering,87.7

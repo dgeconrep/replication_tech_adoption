@@ -1,0 +1,9 @@
+predictor block (p-value of joint F),baseline,uniform 1-3,uniform 1-2
+"GDP growth, inflation, money growth, t-2 to t-3",in span,in span,0.2512 (partly in span)
+"GDP growth, inflation, money growth, t-4 to t-5",0.2945,0.0141,0.0296
+"investment share, short rate, t-2 to t-3",0.0018,in span,0.1317 (partly in span)
+"investment share, short rate, t-4 to t-5",0.0176,0.0006,0.0030
+"all five series, t-3 to t-4",0.0000 (partly in span),0.0020 (partly in span),0.0001
+"all five series, t-4 to t-5",0.0145,0.0001,0.0005
+"credit growth, t-1 to t-3",0.0466,0.0898,0.0183
+"own past, t-1 to t-3",0.2382,0.2810,0.3903

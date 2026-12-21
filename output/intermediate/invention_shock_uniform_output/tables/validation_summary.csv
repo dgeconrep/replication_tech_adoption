@@ -1,0 +1,12 @@
+,baseline,baseline,uniform 1-3,uniform 1-3,uniform 1-2,uniform 1-2
+,statistic,verdict,statistic,verdict,statistic,verdict
+test,,,,,,
+V1b deeper lags,p = 0.2945; within R2 0.0014 vs k/N 0.0028,PASS,p = 0.0001; within R2 0.0061 vs k/N 0.0049,FAIL,p = 0.0001; within R2 0.0068 vs k/N 0.0048,FAIL
+V1c unseen series,p = 0.0035; within R2 0.0076 vs k/N 0.0035,FAIL,p = 0.0898; within R2 0.0033 vs k/N 0.0015,PASS,p = 0.0183; within R2 0.0033 vs k/N 0.0015,FAIL
+V1d own past,p = 0.2382; within R2 0.0007 vs k/N 0.0015,PASS,p = 0.2810; within R2 0.0007 vs k/N 0.0015,PASS,p = 0.3903; within R2 0.0005 vs k/N 0.0015,PASS
+V1 by own-lag depth,"V1d first passes at 5 own lags; V1b p 0.193-0.328, V1c p 0.003-0.004 over 3-6 lags",INFO,"V1d first passes at 5 own lags; V1b p 0.000-0.000, V1c p 0.090-0.097 over 3-6 lags",INFO,"V1d first passes at 5 own lags; V1b p 0.000-0.002, V1c p 0.018-0.025 over 3-6 lags",INFO
+V2 persistence,rho(1) = +0.0077; largest |ACF| over 1-10 is 0.173 at lag 10,PASS,rho(1) = +0.0071; largest |ACF| over 1-10 is 0.171 at lag 10,PASS,rho(1) = +0.0079; largest |ACF| over 1-10 is 0.174 at lag 10,PASS
+V3a cycle clustering,"difference = -0.075, p = 0.0632",PASS,"difference = -0.076, p = 0.0700",PASS,"difference = -0.075, p = 0.0714",PASS
+V3b era balance,sd(1870-1900) / sd(1991-2020) = 0.864,INFO,sd(1870-1900) / sd(1991-2020) = 0.879,INFO,sd(1870-1900) / sd(1991-2020) = 0.869,INFO
+V4b mean zero within country,max |country mean| = 3.68e-09,PASS,max |country mean| = 1.60e-07,PASS,max |country mean| = 3.10e-08,PASS
+V4c zero-inflation,"zeros 38% of rows, 4.4% of sum of squares; coef -0.200 (p = 0.0034)",PASS,"zeros 38% of rows, 4.5% of sum of squares; coef -0.204 (p = 0.0024)",PASS,"zeros 38% of rows, 4.4% of sum of squares; coef -0.202 (p = 0.0028)",PASS

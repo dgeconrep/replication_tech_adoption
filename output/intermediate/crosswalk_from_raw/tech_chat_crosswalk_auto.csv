@@ -1,0 +1,105 @@
+series,chat_label,tech_id,tech_name,gabriel_year_invention,gabriel_year_adoption,match_status,reason,score,cov
+ag_harvester,combine harvester agricultural,combine_harvester,Combine Harvester,1834.0,1950.0,confirmed,,100.0,1.0
+ag_milkingmachine,milking machine agricultural,milking_machine,Milking Machine,1878.0,1935.0,confirmed,,100.0,1.0
+ag_tractor,tractor agricultural,agricultural_tractor,Agricultural tractor,1892.0,1950.0,confirmed,,100.0,1.0
+atm,automated teller machine,automated_teller_machine,Automated Teller Machine,1967.0,1984.0,confirmed,,100.0,1.0
+aviationpkm,civil aviation passenger transport,,,,,rejected,no_lexical_match,85.5,0.25
+aviationtkm,civil aviation freight transport,,,,,rejected,no_lexical_match,87.2,0.5
+bed_acute,acute care hospital bed,,,,,rejected,no_lexical_match,60.0,0.5
+bed_hosp,hospital bed,hospital_helicopter,Hospital helicopter,1970.0,1990.0,confirmed,,85.5,1.0
+bed_longterm,long term care hospital bed,,,,,rejected,no_lexical_match,61.2,0.67
+cabletv,cable television,cable_television,Cable television,1948.0,1989.0,confirmed,,100.0,1.0
+cellphone,mobile telephone,mobile_telephone,Mobile Telephone,1973.0,2008.0,confirmed,,100.0,1.0
+cheque,cheque,,,,,rejected,no_lexical_match,75.0,0.0
+computer,personal computer,ibm_personal_computer,IBM Personal Computer,1981.0,1984.0,confirmed,,100.0,1.0
+creditdebit,credit card debit card,debit_card,Debit Card,1966.0,2005.0,confirmed,,100.0,0.75
+eft,electronic funds transfer,electronic_funds_transfer_at_point_of_sale,Electronic funds transfer at point of sale,1981.0,1995.0,confirmed,,100.0,1.0
+elecprod,electricity production,,,,,rejected,no_lexical_match,85.5,0.5
+fert_total,fertilizer,fertilizer,Fertilizer,1909.0,1965.0,confirmed,,100.0,1.0
+internetuser,internet,internet_tld,Internet TLD,1983.0,1997.0,confirmed,,100.0,1.0
+irrigatedarea,irrigation,irrigation_sprinkler,Irrigation sprinkler,1933.0,1955.0,confirmed,,100.0,1.0
+kidney_dialpat,dialysis kidney,dialysis,Dialysis,1943.0,1972.0,confirmed,,100.0,1.0
+kidney_homedialpat,home dialysis kidney,,,,,rejected,delivery_mode,,
+loom_auto,automatic loom,automatic_totalisator,Automatic totalisator,1913.0,1930.0,confirmed,,85.5,1.0
+loom_total,total loom,,,,,rejected,aggregate_or_residual,,
+mail,postal mail,,,,,rejected,no_lexical_match,85.5,0.5
+med_catscanner,computed tomography scanner medical,computed_tomography,Computed Tomography,1968.0,1980.0,confirmed,,100.0,0.67
+med_lithotriptor,lithotripter medical,lithotripter,Lithotripter,1980.0,1990.0,confirmed,,100.0,1.0
+med_mammograph,mammography medical,mammography,Mammography,1913.0,1992.0,confirmed,,100.0,1.0
+med_mriunit,magnetic resonance imaging medical,magnetic_resonance_imaging,Magnetic resonance imaging,1973.0,1995.0,confirmed,,100.0,1.0
+med_radiationequip,radiation therapy medical,radiation_therapy,Radiation Therapy,1896.0,1930.0,confirmed,,100.0,1.0
+newspaper,newspaper,,,,,rejected,match_outside_year_window,100.0,1.0
+pctdaysurg_cataract,cataract surgery day,,,,,rejected,delivery_mode,,
+pctdaysurg_cholecyst,cholecystectomy day surgery,,,,,rejected,delivery_mode,,
+pctdaysurg_hernia,hernia repair day surgery,,,,,rejected,delivery_mode,,
+pctdaysurg_lapcholecyst,laparoscopic cholecystectomy day surgery,,,,,rejected,delivery_mode,,
+pctdaysurg_tonsil,tonsillectomy day surgery,,,,,rejected,delivery_mode,,
+pctdaysurg_varicosevein,varicose vein surgery day,,,,,rejected,delivery_mode,,
+pcthomedialysis,home dialysis,,,,,rejected,delivery_mode,,
+pctimmunizdpt,diphtheria pertussis tetanus vaccine,,,,,rejected,no_lexical_match,100.0,0.5
+pctimmunizmeas,measles vaccine,measles_vaccine,Measles Vaccine,1962.0,1990.0,confirmed,,100.0,1.0
+pctirrigated,irrigation,irrigation_sprinkler,Irrigation sprinkler,1933.0,1955.0,confirmed,,100.0,1.0
+pctmvbyarea,motor vehicle,motor_vehicle,Motor Vehicle,1885.0,1920.0,confirmed,,100.0,1.0
+pest_total,pesticide,pesticide,Pesticide,1939.0,1945.0,confirmed,,100.0,1.0
+pos,point of sale terminal,point_of_sale_terminal,Point-of-sale terminal,1973.0,1992.0,confirmed,,90.9,1.0
+radio,radio receiver,shortwave_radio_receiver,Shortwave radio receiver,1918.0,1935.0,confirmed,,100.0,1.0
+railline,railway line,elevated_railway_line,Elevated railway line,1868.0,1900.0,confirmed,,100.0,1.0
+railp,railway passenger,,,,,rejected,match_outside_year_window,100.0,1.0
+railpkm,railway passenger,,,,,rejected,match_outside_year_window,100.0,1.0
+railt,railway freight,,,,,rejected,match_outside_year_window,100.0,1.0
+railtkm,railway freight,,,,,rejected,match_outside_year_window,100.0,1.0
+ship_all,all ship,,,,,rejected,aggregate_or_residual,,
+ship_motor,motor ship,universal_motor,Universal Motor,1888.0,1920.0,confirmed,,85.5,1.0
+ship_sail,sailing ship,iron_hulled_sailing_ship,Iron-hulled sailing ship,1834.0,1875.0,confirmed,,100.0,1.0
+ship_steam,steam ship,steam_ship,Steam Ship,1807.0,1880.0,confirmed,,100.0,1.0
+ship_steammotor,steam and motor ship,,,,,rejected,aggregate_or_residual,,
+shipton_all,all ship,,,,,rejected,aggregate_or_residual,,
+shipton_motor,motor ship,universal_motor,Universal Motor,1888.0,1920.0,confirmed,,85.5,1.0
+shipton_sail,sailing ship,iron_hulled_sailing_ship,Iron-hulled sailing ship,1834.0,1875.0,confirmed,,100.0,1.0
+shipton_steam,steam ship,steam_ship,Steam Ship,1807.0,1880.0,confirmed,,100.0,1.0
+shipton_steammotor,steam and motor ship,,,,,rejected,aggregate_or_residual,,
+spindle_mule,mule spinning,,,,,rejected,match_outside_year_window,100.0,1.0
+spindle_ring,ring spinning,ring_spinning,Ring spinning,1828.0,1890.0,confirmed,,100.0,1.0
+steel_acidbess,acid bessemer process steel,bessemer_process,Bessemer Process,1856.0,1875.0,confirmed,,100.0,0.67
+steel_basicbess,basic bessemer process steel,bessemer_process,Bessemer Process,1856.0,1875.0,confirmed,,100.0,0.67
+steel_bof,basic oxygen furnace steel,basic_oxygen_furnace,Basic Oxygen Furnace,1948.0,1970.0,confirmed,,100.0,1.0
+steel_eaf,electric arc furnace steel,electric_arc_furnace,Electric Arc Furnace,1900.0,1910.0,confirmed,,100.0,1.0
+steel_ohf,open hearth furnace steel,open_hearth_furnace,Open hearth furnace,1864.0,1910.0,confirmed,,100.0,1.0
+steel_other,other process steel,,,,,rejected,aggregate_or_residual,,
+steel_stainless,stainless steel,stainless_steel,Stainless Steel,1913.0,1930.0,confirmed,,100.0,1.0
+surg_appendectomy,appendectomy surgery,,,,,rejected,no_lexical_match,75.0,1.0
+surg_breastcnsv,breast conserving surgery,breast_conserving_surgery,Breast-conserving surgery,1924.0,1990.0,confirmed,,96.0,1.0
+surg_cardcath,cardiac catheter surgery,cardiac_catheter,Cardiac catheter,1929.0,1965.0,confirmed,,100.0,1.0
+surg_cataract,cataract surgery,advanced_cataract_surgery,Advanced Cataract Surgery,1967.0,1995.0,confirmed,,100.0,1.0
+surg_cholecyst,cholecystectomy surgery,cholecystectomy,Cholecystectomy,1882.0,1905.0,confirmed,,100.0,1.0
+surg_corbypass,coronary artery bypass grafting surgery,coronary_artery_bypass_grafting,Coronary Artery Bypass Grafting,1967.0,1979.0,confirmed,,100.0,1.0
+surg_corinterven,percutaneous coronary intervention surgery,percutaneous_coronary_intervention,Percutaneous coronary intervention,1977.0,1986.0,confirmed,,100.0,1.0
+surg_corstent,coronary artery stent surgery,coronary_artery_stent,Coronary artery stent,1983.0,1999.0,confirmed,,100.0,1.0
+surg_csection,caesarean section surgery,,,,,rejected,match_outside_year_window,85.5,1.0
+surg_hernia,hernia repair surgery,laparoscopic_hiatal_hernia_repair,Laparoscopic hiatal hernia repair,1991.0,1999.0,confirmed,,85.5,1.0
+surg_hipreplace,hip replacement surgery,,,,,rejected,no_lexical_match,90.0,0.5
+surg_hysterectomy,hysterectomy surgery,,,,,rejected,no_lexical_match,75.0,1.0
+surg_kneereplace,knee replacement surgery,knee_replacement,Knee replacement,1951.0,1995.0,confirmed,,100.0,1.0
+surg_lapcholecyst,laparoscopic cholecystectomy surgery,,,,,rejected,no_lexical_match,100.0,0.5
+surg_mastectomy,mastectomy surgery,modified_radical_mastectomy,Modified radical mastectomy,1948.0,1977.0,confirmed,,85.5,1.0
+surg_pacemaker,pacemaker surgery,pacemakers,Pacemakers,1926.0,1979.0,confirmed,,85.3,1.0
+surg_prostatetrans,transurethral resection of the prostate surgery,transurethral_resection_of_the_prostate,Transurethral resection of the prostate,1926.0,1955.0,confirmed,,100.0,1.0
+surg_prostatextrans,prostatectomy surgery,radical_retropubic_prostatectomy,Radical retropubic prostatectomy,1982.0,1992.0,confirmed,,85.5,1.0
+surg_tonsil,tonsillectomy surgery,,,,,rejected,match_outside_year_window,100.0,1.0
+surg_varicosevein,varicose vein surgery,,,,,rejected,no_lexical_match,85.5,0.33
+telegram,telegraph,telegraph,Telegraph,1837.0,1866.0,confirmed,,100.0,1.0
+telephone,telephone,telephone,Telephone,1876.0,1950.0,confirmed,,100.0,1.0
+transplant_bonemarrow,transplant bone marrow,high_dose_chemotherapy_and_bone_marrow_transplant,High-dose chemotherapy and bone marrow transplant,1969.0,1995.0,confirmed,,100.0,1.0
+transplant_heart,transplant heart,heart_transplantation,Heart Transplantation,1967.0,1985.0,confirmed,,86.5,1.0
+transplant_kidney,transplant kidney,kidney_transplantation,Kidney Transplantation,1954.0,1985.0,confirmed,,87.2,1.0
+transplant_liver,transplant liver,liver_transplantation,Liver Transplantation,1967.0,1988.0,confirmed,,86.5,1.0
+transplant_lung,transplant lung,lung_transplantation,Lung Transplantation,1963.0,1995.0,confirmed,,85.7,1.0
+tv,television,television,Television,1927.0,1954.0,confirmed,,100.0,1.0
+txtlmat_artif,artificial fiber textile,artificial_fiber,Artificial fiber,1884.0,1930.0,confirmed,,100.0,1.0
+txtlmat_otherraw,other raw fiber textile,,,,,rejected,aggregate_or_residual,,
+txtlmat_synth,synthetic fiber textile,synthetic_fiber,Synthetic fiber,1935.0,1950.0,confirmed,,100.0,1.0
+txtlmat_totalraw,raw fiber textile,,,,,rejected,aggregate_or_residual,,
+vehicle_car,passenger car vehicle,,,,,rejected,no_lexical_match,68.0,1.0
+vehicle_com,commercial vehicle,commercial_tv,Commercial TV,1927.0,1955.0,confirmed,,87.0,1.0
+visitorbeds,hotel bed,,,,,rejected,no_lexical_match,85.5,0.5
+visitorrooms,hotel room,,,,,rejected,no_lexical_match,85.5,0.5

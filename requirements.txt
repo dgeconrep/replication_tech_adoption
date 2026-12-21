@@ -1,0 +1,19 @@
+# Python >= 3.11. Tested end to end with Python 3.13.14 and exactly these versions.
+# Install with:  pip install -r requirements.txt
+numpy==2.4.5
+pandas==3.0.3
+matplotlib==3.11.0
+scipy==1.17.1
+pyfixest==0.60.0
+linearmodels==7.0
+joblib==1.6.0
+threadpoolctl==3.8.0
+pyarrow==24.0.0
+openpyxl==3.1.5
+rapidfuzz==3.14.5
+papermill==2.7.0
+ipykernel==7.4.0
+
+# Only for notebooks/extract_country_adoption_years_batch.ipynb, which main.ipynb does not run
+# (it needs an OpenAI API key):
+# openai-gabriel==1.1.9

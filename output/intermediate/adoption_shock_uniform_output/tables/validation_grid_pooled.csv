@@ -1,0 +1,9 @@
+"predictor block (p-value), pooled shock",baseline,uniform 1-3,"uniform 1-3, gap 1-3"
+"GDP growth, inflation, money growth, t-2 to t-3",in span,in span,in span
+"GDP growth, inflation, money growth, t-4 to t-5",0.1439,0.0979,0.0870
+"investment share, short rate, t-2 to t-3",0.1841,in span,in span
+"investment share, short rate, t-4 to t-5",0.2483,0.2735,0.2780
+"all five series, t-4 to t-5",0.0243,0.0270,0.0205
+"frontier gap, t-2 to t-3",0.8884,0.9123,in span
+"credit growth, t-1 to t-3",0.3757,0.2730,0.3166
+"own past, t-1 to t-3",0.9951,0.9769,0.9766

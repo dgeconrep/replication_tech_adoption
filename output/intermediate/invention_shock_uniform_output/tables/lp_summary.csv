@@ -1,0 +1,10 @@
+outcome,baseline: horizons significant,uniform 1-3: horizons significant,uniform 1-2: horizons significant,uniform 1-3: horizons moved,uniform 1-2: horizons moved,max |u3 - base|,max |base|
+Price level,"3,7,8,9,10","3,7,8,9,10","7,8,9,10",-,-,0.03875886796547168,0.8676037746063822
+Total factor productivity,"2,3,4","2,3","2,3,4",-,-,0.031538593085662245,0.3125555971988795
+Real GDP per capita,"1,2,3,4,5","1,2,3,4,5","1,2,3,4,5",-,-,0.036631906709430576,0.4446539397861325
+Hours worked per capita,-,-,-,-,-,0.007370242770489255,0.34207178113572756
+Unemployment rate,-,-,-,-,-,0.014575325504355204,0.08842254397166123
+Real wage,5,5,"2,3,4,5",-,-,0.016572939199619066,0.27481123283579506
+Labour productivity,3,-,3,3,-,0.04150622483781033,0.19614919461335667
+Total return on equity,2,"1,2","1,2",-,-,0.0989075152068612,0.6772006033501623
+Gross capital share,-,-,-,-,-,0.02273717702206958,0.04425555334423785

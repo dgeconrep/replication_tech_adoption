@@ -1,0 +1,105 @@
+series,chat_label,tech_id,tech_name,gabriel_year_invention,gabriel_year_adoption,match_status,note
+ag_harvester,combine harvester,combine_harvester,Combine Harvester,1834,1950,confirmed,
+ag_milkingmachine,milking machine,milking_machine,Milking Machine,1878,1935,confirmed,
+ag_tractor,tractor,agricultural_tractor,Agricultural tractor,1892,1950,confirmed,
+atm,automated teller machine,automated_teller_machine,Automated Teller Machine,1967,1984,confirmed,
+aviationpkm,civil aviation passenger transport,commercial_airliner,Commercial airliner,1913,1939,confirmed,civil aviation proxied by the commercial airliner
+aviationtkm,civil aviation freight transport,commercial_airliner,Commercial airliner,1913,1939,confirmed,civil aviation proxied by the commercial airliner
+bed_acute,acute care hospital bed,,,,,rejected,"hospital capacity, not a technology"
+bed_hosp,hospital bed,,,,,rejected,"hospital capacity, not a technology"
+bed_longterm,long-term care hospital bed,,,,,rejected,"hospital capacity, not a technology"
+cabletv,cable television,cable_television,Cable television,1948,1989,confirmed,
+cellphone,mobile telephone,mobile_telephone,Mobile Telephone,1973,2008,confirmed,
+cheque,cheque,,,,,rejected,no counterpart in GABRIEL
+computer,personal computer,personal_computers,Personal computers,1971,1987,confirmed,
+creditdebit,credit and debit card,credit_card,Credit Card,1946,1989,confirmed,CHAT pools credit and debit cards
+eft,electronic funds transfer,electronic_funds_transfer_at_point_of_sale,Electronic funds transfer at point of sale,1981,1995,confirmed,GABRIEL entry is EFTPOS specifically
+elecprod,electricity generation,electric_power_station,Electric power station,1882,1902,confirmed,"generation capacity, not the generator itself"
+fert_total,chemical fertilizer,fertilizer,Fertilizer,1909,1965,confirmed,
+internetuser,internet,the_internet,The Internet,1969,2000,confirmed,
+irrigatedarea,irrigation,,,,,rejected,irrigation predates the sample; GABRIEL has only specific modern variants
+kidney_dialpat,kidney dialysis,dialysis,Dialysis,1943,1972,confirmed,
+kidney_homedialpat,home kidney dialysis,,,,,rejected,"delivery mode of dialysis, not a distinct technology"
+loom_auto,automatic loom,,,,,rejected,Northrop automatic loom absent from GABRIEL; the `loom` entry is dated 1989 and unusable
+loom_total,power loom,,,,,rejected,power loom absent from GABRIEL
+mail,postal mail,,,,,rejected,postal service predates the sample
+med_catscanner,computed tomography scanner,computed_tomography,Computed Tomography,1968,1980,confirmed,
+med_lithotriptor,lithotripter,lithotripter,Lithotripter,1980,1990,confirmed,
+med_mammograph,mammography,mammography,Mammography,1913,1992,confirmed,
+med_mriunit,magnetic resonance imaging,magnetic_resonance_imaging,Magnetic resonance imaging,1973,1995,confirmed,
+med_radiationequip,radiation therapy equipment,radiation_therapy,Radiation Therapy,1896,1930,confirmed,
+newspaper,newspaper,rotary_printing_press,Rotary printing press,1843,1875,confirmed,circulation proxies press technology; concept match is loose
+pctdaysurg_cataract,cataract day surgery,,,,,rejected,"day-surgery share is a delivery mode, not a technology"
+pctdaysurg_cholecyst,cholecystectomy day surgery,,,,,rejected,"day-surgery share is a delivery mode, not a technology"
+pctdaysurg_hernia,hernia day surgery,,,,,rejected,"day-surgery share is a delivery mode, not a technology"
+pctdaysurg_lapcholecyst,laparoscopic cholecystectomy day surgery,,,,,rejected,"day-surgery share is a delivery mode, not a technology"
+pctdaysurg_tonsil,tonsillectomy day surgery,,,,,rejected,"day-surgery share is a delivery mode, not a technology"
+pctdaysurg_varicosevein,varicose vein day surgery,,,,,rejected,"day-surgery share is a delivery mode, not a technology"
+pcthomedialysis,home dialysis,,,,,rejected,"delivery mode of dialysis, not a distinct technology"
+pctimmunizdpt,diphtheria-pertussis-tetanus vaccine,diphtheria_vaccine,Diphtheria vaccine,1923,1990,confirmed,CHAT series is the combined DPT vaccine
+pctimmunizmeas,measles vaccine,measles_vaccine,Measles Vaccine,1962,1990,confirmed,
+pctirrigated,irrigation,,,,,rejected,irrigation predates the sample
+pctmvbyarea,motor vehicle,motor_vehicle,Motor Vehicle,1885,1920,confirmed,
+pest_total,chemical pesticide,pesticide,Pesticide,1939,1945,confirmed,
+pos,point of sale terminal,point_of_sale_terminal,Point-of-sale terminal,1973,1992,confirmed,
+radio,radio,broadcast_radio_receiver,Broadcast radio receiver,1906,1924,confirmed,
+railline,railway,locomotive,Locomotive,1804,1850,confirmed,railway route-km; GABRIEL entry is the railway locomotive
+railp,railway passenger transport,passenger_train,Passenger Train,1825,1850,confirmed,
+railpkm,railway passenger transport,passenger_train,Passenger Train,1825,1850,confirmed,
+railt,railway freight transport,locomotive,Locomotive,1804,1850,confirmed,rail freight; underlying technology is the railway
+railtkm,railway freight transport,locomotive,Locomotive,1804,1850,confirmed,rail freight; underlying technology is the railway
+ship_all,merchant ship,,,,,rejected,"aggregate fleet, not a single technology"
+ship_motor,motor ship,marine_diesel_engine,Marine Diesel engine,1910,1960,confirmed,
+ship_sail,sailing ship,,,,,rejected,sailing ships predate the sample
+ship_steam,steamship,steam_ship,Steam Ship,1807,1880,confirmed,
+ship_steammotor,steam and motor ship,,,,,rejected,composite of two technologies
+shipton_all,merchant ship,,,,,rejected,"aggregate fleet, not a single technology"
+shipton_motor,motor ship,marine_diesel_engine,Marine Diesel engine,1910,1960,confirmed,tonnage measure of the same technology as ship_motor
+shipton_sail,sailing ship,,,,,rejected,sailing ships predate the sample
+shipton_steam,steamship,steam_ship,Steam Ship,1807,1880,confirmed,tonnage measure of the same technology as ship_steam
+shipton_steammotor,steam and motor ship,,,,,rejected,composite of two technologies
+spindle_mule,spinning mule,,,,,rejected,spinning mule (1779) predates the sample window
+spindle_ring,ring spinning frame,ring_spinning,Ring spinning,1828,1890,confirmed,
+steel_acidbess,acid Bessemer process,bessemer_process,Bessemer Process,1856,1875,confirmed,CHAT splits acid/basic; GABRIEL has the Bessemer process
+steel_basicbess,basic Bessemer process,gilchrist_thomas_process,Gilchrist-Thomas process,1878,1884,confirmed,basic Bessemer = Thomas-Gilchrist
+steel_bof,basic oxygen furnace,basic_oxygen_furnace,Basic Oxygen Furnace,1948,1970,confirmed,
+steel_eaf,electric arc furnace,electric_arc_furnace,Electric Arc Furnace,1900,1910,confirmed,
+steel_ohf,open hearth furnace,open_hearth_furnace,Open hearth furnace,1864,1910,confirmed,
+steel_other,other steel process,,,,,rejected,residual category
+steel_stainless,stainless steel,stainless_steel,Stainless Steel,1913,1930,confirmed,
+surg_appendectomy,appendectomy,,,,,rejected,not in GABRIEL
+surg_breastcnsv,breast conserving surgery,breast_conserving_surgery,Breast-conserving surgery,1924,1990,confirmed,
+surg_cardcath,cardiac catheterization,cardiac_catheter,Cardiac catheter,1929,1965,confirmed,
+surg_cataract,cataract surgery,phacoemulsification,Phacoemulsification,1967,1995,confirmed,modern cataract surgery technique
+surg_cholecyst,cholecystectomy,cholecystectomy,Cholecystectomy,1882,1905,confirmed,
+surg_corbypass,coronary artery bypass graft,coronary_artery_bypass_grafting,Coronary Artery Bypass Grafting,1967,1979,confirmed,
+surg_corinterven,percutaneous coronary intervention,percutaneous_coronary_intervention,Percutaneous coronary intervention,1977,1986,confirmed,
+surg_corstent,coronary stent,coronary_artery_stent,Coronary artery stent,1983,1999,confirmed,
+surg_csection,caesarean section,,,,,rejected,not in GABRIEL
+surg_hernia,hernia repair,inguinal_hernia_repair,Inguinal Hernia Repair,1884,1900,confirmed,
+surg_hipreplace,hip replacement,hip_arthroplasty,Hip arthroplasty,1962,1975,confirmed,
+surg_hysterectomy,hysterectomy,,,,,rejected,only the laparoscopic variant is in GABRIEL
+surg_kneereplace,knee replacement,knee_replacement,Knee replacement,1951,1995,confirmed,
+surg_lapcholecyst,laparoscopic cholecystectomy,laparoscopy,Laparoscopy,1901,1992,confirmed,enabling technology; GABRIEL lacks the specific procedure
+surg_mastectomy,mastectomy,halsted_radical_mastectomy,Halsted radical mastectomy,1889,1910,confirmed,
+surg_pacemaker,cardiac pacemaker,pacemakers,Pacemakers,1926,1979,confirmed,
+surg_prostatetrans,transurethral prostatectomy,transurethral_resection_of_the_prostate,Transurethral resection of the prostate,1926,1955,confirmed,
+surg_prostatextrans,open prostatectomy,radical_retropubic_prostatectomy,Radical retropubic prostatectomy,1982,1992,confirmed,open prostatectomy
+surg_tonsil,tonsillectomy,,,,,rejected,not in GABRIEL
+surg_varicosevein,varicose vein surgery,,,,,rejected,not in GABRIEL
+telegram,telegraph,telegraph,Telegraph,1837,1866,confirmed,
+telephone,telephone,telephone,Telephone,1876,1950,confirmed,
+transplant_bonemarrow,bone marrow transplant,high_dose_chemotherapy_and_bone_marrow_transplant,High-dose chemotherapy and bone marrow transplant,1969,1995,confirmed,
+transplant_heart,heart transplant,heart_transplantation,Heart Transplantation,1967,1985,confirmed,
+transplant_kidney,kidney transplant,kidney_transplantation,Kidney Transplantation,1954,1985,confirmed,
+transplant_liver,liver transplant,liver_transplantation,Liver Transplantation,1967,1988,confirmed,
+transplant_lung,lung transplant,lung_transplantation,Lung Transplantation,1963,1995,confirmed,
+tv,television,television,Television,1927,1954,confirmed,
+txtlmat_artif,artificial fibre,artificial_fiber,Artificial fiber,1884,1930,confirmed,
+txtlmat_otherraw,other raw textile fibre,,,,,rejected,residual category
+txtlmat_synth,synthetic fibre,synthetic_fiber,Synthetic fiber,1935,1950,confirmed,
+txtlmat_totalraw,raw textile fibre,,,,,rejected,aggregate of several fibre technologies
+vehicle_car,passenger car,automobile,Automobile,1885,1925,confirmed,
+vehicle_com,commercial vehicle,motor_truck,Motor truck,1896,1920,confirmed,
+visitorbeds,hotel bed,,,,,rejected,"hotel capacity, not a technology"
+visitorrooms,hotel room,,,,,rejected,"hotel capacity, not a technology"

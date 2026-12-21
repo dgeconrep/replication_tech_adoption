@@ -1,0 +1,10 @@
+Test,Statistic,Threshold,Verdict
+V1 forecastability (outside the equation's span),"joint F: V1b: p = 0.1439, V1c: p = 0.1311, V1d: p = 0.9951; 0/3 reject at 5\%",fail to reject at 5\% on every out-of-span test,PASS
+V2 persistence,rho(1) = -0.0072,|rho(1)| < 0.2,PASS
+V3a cycle clustering,"difference = -0.127, p = 0.0721",no difference at 5\%,PASS
+V3b era balance,sd(1870-1900) / sd(1991-2020) = 0.402,no threshold set,INFO
+V4a shock vs dating quality,"max |corr| over gap\_mean, conf\_weight = 0.0398",|corr| < 0.2,PASS
+V4b mean zero within country,max |country mean| = 1.59e-16,< 1e-6,PASS
+V5a extreme shocks: the count channel,median A/A\_hat = 0.83 (bottom) vs 1.17 (top),no threshold set,INFO
+V5b extreme shocks: the composition channel,"coef on shock in cons\_year regression = +0.00060 (p = 0.138), 1.4\% of a sd",no composition effect (a null is the informative outcome here),PASS
+V5c positive shocks are not filler,top-decile count +2.57 per sd (p = 0.000); top-decile share flat (p = 0.167),share unchanged while count rises,PASS
